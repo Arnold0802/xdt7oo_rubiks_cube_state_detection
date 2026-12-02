@@ -1,0 +1,13 @@
+# A kész Rubik-kocka-állapotfelismerő pipeline közvetlen függőségei.
+# A pontos verziók a futtatási környezethez igazítandók.
+# A torch és torchvision csomagok egymással kompatibilis változatai szükségesek.
+# CUDA-s futtatáshoz a megfelelő GPU-támogatású PyTorch-telepítést kell használni.
+
+ultralytics
+opencv-python
+numpy
+torch
+torchvision
+Pillow
+matplotlib
+openpyxl
