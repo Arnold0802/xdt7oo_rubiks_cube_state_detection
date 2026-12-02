@@ -1,0 +1,1 @@
+ez a dúsítás előtti állapot, a teljes dataset google drive linken érhető el
